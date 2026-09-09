@@ -71,3 +71,5 @@
 | 2026-08-02 | thinking/world-models/04-复利与时间.md | thinking | 复利资产与时间折现的长期决策层 |
 | 2026-08-02 | _meta/router.md | meta | 将世界模型接入重大决策、人际商务、哲学认知与关系问题的渐进式路由 |
 | 2026-08-02 | thinking/_index.md | thinking | 登记「世界观操作系统」大型体系 thread 及组件例外规则 |
+| 2026-09-09 | thinking/本我超我自我与道_欲名控制.md | thinking | 新建「自我与无为」thread：本我=欲、超我=名、自我=控制，道让三者退回恰当位置 |
+| 2026-09-09 | thinking/_index.md | thinking | 登记「自我与无为」thread |
