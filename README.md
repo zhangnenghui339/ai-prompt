@@ -1,70 +1,28 @@
-# Second Brain｜AI 提示词与项目知识库
+# ai-prompt
+**可复用 AI 提示词库：根据任务选择合适的分析角色和执行方法。**
 
-## 仓库定位
+[提示词索引](prompts/_index.md)
 
-**AI 提示词与项目知识库：角色提示词、问题背景与上下文、CareerRadar 项目资料、决策记录、思维框架和 AI 归档路由。**
+| 场景 | 目录 |
+| --- | --- |
+| 商业、SEO 与增长 | [business](prompts/business/) |
+| 判断与决策 | [decision](prompts/decision/) |
+| 认知与行为分析 | [persona](prompts/persona/) |
+| 表达与解释 | [expression](prompts/expression/) |
+| 心理反思 | [psychology](prompts/psychology/) |
+| 亲子教育 | [parenting](prompts/parenting/) |
 
-- **可见性：Public（公开）。**
-- 核心入口：[提示词索引](prompts/_index.md)、[AI 路由](_meta/router.md)、[全局索引](_meta/index.md)、[CareerRadar 项目](projects/careerradar/_overview.md)。
-- 项目策略与知识放在这里；网站源码见 [my-demo-astro](https://github.com/zhangnenghui339/my-demo-astro)。
-- “个人知识库”表示用途，不代表私有访问权限；新增可复用材料应先确认适合公开。
+## 使用
+1. 明确本次问题、目标与限制。
+2. 从索引选择最相关的一个提示词，必要时增加一个辅助角色。
+3. 单独提供任务背景与证据；输出区分事实、判断、假设与行动。
+4. 任务结果和个人记录保存在对应知识库，不写回通用提示词。
 
-以 Inbox 为唯一入口、AI 为归档引擎、结构化元数据为索引层的个人知识管道。
+## 仓库边界
+本仓库仅维护通用提示词与使用说明，不保存项目计划、验证资料、个人背景或家庭记录。
 
-## AI 使用者:从这里开始
-**进入本仓库的任何 AI,第一步必读 [`_meta/router.md`](_meta/router.md)** —— 它定义了:我是谁、沟通规则、问题域→角色→记忆的路由表、渐进式读取纪律。
+## 迁移入口
+2026-12-08：second-brain 更名为 ai-prompt，非提示词资料已完成迁移并从当前分支移除。
+[个人知识库入口（需访问权限）](https://github.com/zhangnenghui339/personal-ai-context/blob/main/CONTEXT_INDEX.md)
 
-## 每次对话怎么起头(入场提示词)
-
-把知识库文件给 AI 时,配合下面这段话作为开场白(也存在 `_meta/entry-prompt.md`,直接复制用):
-
-```
-你现在拥有我的私人知识库文件(已附上)。在回答任何问题之前:
-
-1. 先读 _meta/router.md —— 这是你的行为总纲,包含我是谁、
-   沟通规则、以及"问题域→角色→记忆"的路由表
-2. 根据我问题所属的域,按 router.md 第 3 节的路由表,
-   加载对应的 prompts/ 角色文件 和相关记忆文件
-3. 严格遵守 router.md 第 2 节的硬性规则(中文回复、
-   引用注明来源、family/finance 被动引用等)
-
-现在我的问题是:[你的实际问题]
-```
-
-## 目录结构
-
-```
-knowledge-base/
-├── README.md                        # AI 入口指引 + 目录说明
-├── _meta/
-│   ├── router.md                    # ★ 路由表:我是谁 + 沟通规则 + 域→角色→记忆 + 读取纪律
-│   ├── entry-prompt.md              # 每次对话开头粘贴的入场提示词
-│   ├── taxonomy.md                  # 归档分类规则(7 个 type + frontmatter 模板 + 判定优先级)
-│   ├── agent.md                     # 归档 Agent SOP(6 步工作流 + 硬性禁令)
-│   └── index.md                     # 全局索引(agent 维护)
-├── inbox/                           # 唯一入口
-│   ├── README.md
-│   └── _review/                     # 低置信度待人工确认
-├── projects/careerradar/_overview.md  # 已预填:定位/技术栈/当前状态/决策指针
-├── decisions/
-│   ├── _index.md
-│   └── _template.md                 # ADR 模板(结论不可改,只追加复盘)
-├── thinking/
-│   ├── _index.md                    # ★ 已预填 7 条 thread,映射你的 20+ 篇 temp
-│   └── principles.md                # 已升格原则(Kelly/资产三分/九门指针等)
-├── prompts/
-│   ├── _index.md                    # 六类角色索引,对应腾讯文档现有分类
-│   ├── decision/ persona/ business/ expression/ psychology/ writing/
-│   └── parenting/教育决策顾问.md         # ★ 新建的教育决策角色(含焦虑隔离检查机制)
-├── family/
-│   ├── daughter/_overview.md        # sensitivity: private
-│   └── partner/_overview.md
-├── finance/_index.md                # 敏感,被动引用,可拆独立私库
-├── reading/_index.md
-└── tasks/_index.md                  # 只放 if-then 决策规则型任务
-```
-
-## 三条核心机制
-1. **路由**:问题域 → 角色 + 记忆 三元绑定(router.md)
-2. **归档**:inbox → 分类 → thread 归并(递进/新链/升格)→ 更新索引(agent.md)
-3. **沉淀**:thread 收敛后升格进 `thinking/principles.md`,成为 L1 常驻记忆
+旧提交历史保留。
