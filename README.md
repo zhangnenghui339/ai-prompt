@@ -1,4 +1,13 @@
-# 私人 AI 协作知识库
+# Second Brain｜AI 提示词与项目知识库
+
+## 仓库定位
+
+**AI 提示词与项目知识库：角色提示词、问题背景与上下文、CareerRadar 项目资料、决策记录、思维框架和 AI 归档路由。**
+
+- **可见性：Public（公开）。**
+- 核心入口：[提示词索引](prompts/_index.md)、[AI 路由](_meta/router.md)、[全局索引](_meta/index.md)、[CareerRadar 项目](projects/careerradar/_overview.md)。
+- 项目策略与知识放在这里；网站源码见 [my-demo-astro](https://github.com/zhangnenghui339/my-demo-astro)。
+- “个人知识库”表示用途，不代表私有访问权限；新增可复用材料应先确认适合公开。
 
 以 Inbox 为唯一入口、AI 为归档引擎、结构化元数据为索引层的个人知识管道。
 
