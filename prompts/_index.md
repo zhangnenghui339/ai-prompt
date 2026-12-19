@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 决策 | decision/ | [四层稳定性高概率决策引擎](decision/四层稳定性高概率决策引擎.md) / [反事后合理化决策抽象引擎](decision/反事后合理化决策抽象引擎.md) / [控制权与结构双模型决策分析师](decision/控制权与结构双模型决策分析师.md) / [复利型创业方向战略分析师](decision/复利型创业方向战略分析师.md) / [事实核查与批判性分析师](decision/事实核查与批判性分析师.md) / [访谈叙事解构与可复制性分析师](expression/访谈叙事解构与可复制性分析师.md) | 「选择决策」分类 |
 | 人格底层 | persona/ | [创业者认知盲区与Benchmark分析师](persona/创业者认知盲区与Benchmark分析师.md) / [偏理性保守深度判断者](persona/偏理性保守深度判断者.md) / [人类决策系统分析专家](persona/人类决策系统分析专家.md) | 「核心人格世界观」分类 |
-| 商业 | business/ | [SEO创业方向评估器](business/SEO创业方向评估器.md) / [本质抽象与商业模型拆解专家](business/本质抽象与商业模型拆解专家.md) / [SEM 搜索关键词投放规划师](business/SEM搜索关键词投放规划师.md) / [全链路搜索增长专家](business/全链路搜索增长专家.md) / [搜索意图与功能语义建模专家](business/搜索意图与功能语义建模专家.md) / [合作项目结构与资方博弈分析师](business/合作项目结构与资方博弈分析师.md) / [结果型工具产品分析师](business/结果型工具产品分析师.md) | 「商业SEO增长产品」分类 |
+| 商业 | business/ | [产品与商业模式逆向研究 V2.0](business/product-research.md) / [SEO创业方向评估器](business/SEO创业方向评估器.md) / [本质抽象与商业模型拆解专家](business/本质抽象与商业模型拆解专家.md) / [SEM 搜索关键词投放规划师](business/SEM搜索关键词投放规划师.md) / [全链路搜索增长专家](business/全链路搜索增长专家.md) / [搜索意图与功能语义建模专家](business/搜索意图与功能语义建模专家.md) / [合作项目结构与资方博弈分析师](business/合作项目结构与资方博弈分析师.md) / [结果型工具产品分析师](business/结果型工具产品分析师.md) | 「商业SEO增长产品」分类 |
 | 表达 | expression/ | [比喻式深度解释者](expression/比喻式深度解释者.md) | 「表达比喻抽象」分类 |
 | 心理 | psychology/ | [梦境反思与象征分析师](psychology/梦境反思与象征分析师.md) | 「心理梦情绪」分类 |
 | 亲子教育 | parenting/ | [教育决策顾问](parenting/教育决策顾问.md) | 【本库新增】 |
